@@ -1,0 +1,33 @@
+﻿@model CadastroAluno.Models.Aluno
+
+<h1>Cadastro de Aluno</h1>
+
+<form asp-action="Cadastrar" method="post">
+    <div>
+        <label asp-for="Nome"></label>
+        <input asp-for="Nome" class="form-control" />
+        <span asp-validation-for="Nome" style="color:red"></span>
+    </div>
+    <div>
+        <label asp-for="Email"></label>
+        <input asp-for="Email" class="form-control" />
+        <span asp-validation-for="Email" style="color:red"></span>
+    </div>
+    <div>
+        <label asp-for="RA"></label>
+        <input asp-for="RA" class="form-control" />
+        <span asp-validation-for="RA" style="color:red"></span>
+    </div>
+    <div>
+        <label asp-for="Curso"></label>
+        <input asp-for="Curso" class="form-control" />
+        <span asp-validation-for="Curso" style="color:red"></span>
+    </div>
+    <div>
+        <label asp-for="DataNascimento"></label>
+        <input asp-for="DataNascimento" class="form-control" type="date" />
+        <span asp-validation-for="DataNascimento" style="color:red"></span>
+    </div>
+    <br>
+    <button type="submit">Cadastrar</button>
+</form>

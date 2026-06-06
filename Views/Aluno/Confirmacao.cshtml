@@ -1,0 +1,13 @@
+﻿@model CadastroAluno.Models.Aluno
+
+<h1 style="color:green">Cadastro realizado com sucesso!</h1>
+
+<ul>
+    <li><strong>Nome:</strong> @Model.Nome</li>
+    <li><strong>Email:</strong> @Model.Email</li>
+    <li><strong>RA:</strong> @Model.RA</li>
+    <li><strong>Curso:</strong> @Model.Curso</li>
+    <li><strong>Data de Nascimento:</strong> @Model.DataNascimento.ToString("dd/MM/yyyy")</li>
+</ul>
+
+<a href="/Aluno/Cadastrar">Cadastrar outro</a>
