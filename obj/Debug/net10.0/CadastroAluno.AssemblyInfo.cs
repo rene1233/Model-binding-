@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CadastroAluno")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+920b48e2269f515e9664eb19493cb0851797a7d5")]
 [assembly: System.Reflection.AssemblyProductAttribute("CadastroAluno")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CadastroAluno")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
